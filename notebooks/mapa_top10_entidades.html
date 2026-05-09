@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_17be3625ff4a4fd3264522d290e073af {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; 
+            bottom: 50px; left: 50px; width: 200px; height: 120px; 
+            background-color: white; border:2px solid grey; z-index:9999; 
+            font-size:14px; padding: 10px">
+    <h4 style="margin: 0 0 10px 0;">Top 10 Entidades</h4>
+    <p><i class="fa fa-circle" style="color:red"></i> #1 Ministerio Educación</p>
+    <p><i class="fa fa-circle" style="color:orange"></i> #2-3 Top 3</p>
+    <p><i class="fa fa-circle" style="color:yellow"></i> #4-6 Top 6</p>
+    <p><i class="fa fa-circle" style="color:lightblue"></i> #7-10 Top 10</p>
+</div>
+    
+            <div class="folium-map" id="map_17be3625ff4a4fd3264522d290e073af" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_17be3625ff4a4fd3264522d290e073af = L.map(
+                "map_17be3625ff4a4fd3264522d290e073af",
+                {
+                    center: [4.5709, -74.2973],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_aae70ff052ca73bb6b68cf482b827a28 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_aae70ff052ca73bb6b68cf482b827a28.addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+            var circle_marker_cf9228435ff5217e8825c0f38be0402e = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 30, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_42dcb2b7a32fdb83473be3d6eb7c5da0 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_cf187798acd7fecce2c3b1ca32b083d4 = $(`<div id="html_cf187798acd7fecce2c3b1ca32b083d4" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">MINISTERIO DE EDUCACION NACIONAL</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 332,370</p>             <p style="margin: 3px 0;"><b>Sector:</b> EDUCACIÃN</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> MINISTERIO</p>             <p style="margin: 3px 0;"><b>Nivel:</b> CENTRAL</p>         </div>         </div>`)[0];
+                popup_42dcb2b7a32fdb83473be3d6eb7c5da0.setContent(html_cf187798acd7fecce2c3b1ca32b083d4);
+            
+        
+
+        circle_marker_cf9228435ff5217e8825c0f38be0402e.bindPopup(popup_42dcb2b7a32fdb83473be3d6eb7c5da0)
+        ;
+
+        
+    
+    
+            circle_marker_cf9228435ff5217e8825c0f38be0402e.bindTooltip(
+                `<div>
+                     #46: MINISTERIO DE EDUCACION NACIONAL
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c9b7f7c6bc7499650ed6db4f0a060470 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_b599c2d3812211be66cbadeac8e484e9 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_bfa37c2384d48d2fb4c3bcb260e52361 = $(`<div id="html_bfa37c2384d48d2fb4c3bcb260e52361" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">CORTE SUPREMA DE JUSTICIA</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 30,800</p>             <p style="margin: 3px 0;"><b>Sector:</b> NO APLICA</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> CORTE SUPREMA DE JUSTICIA</p>             <p style="margin: 3px 0;"><b>Nivel:</b> NO APLICA</p>         </div>         </div>`)[0];
+                popup_b599c2d3812211be66cbadeac8e484e9.setContent(html_bfa37c2384d48d2fb4c3bcb260e52361);
+            
+        
+
+        circle_marker_c9b7f7c6bc7499650ed6db4f0a060470.bindPopup(popup_b599c2d3812211be66cbadeac8e484e9)
+        ;
+
+        
+    
+    
+            circle_marker_c9b7f7c6bc7499650ed6db4f0a060470.bindTooltip(
+                `<div>
+                     #150: CORTE SUPREMA DE JUSTICIA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3536373d7c3318bdb516674946c0aef9 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_66c7a6f93757d7f6fe3a31cf66119da8 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2e0302e204521dd812ca82cbbf382618 = $(`<div id="html_2e0302e204521dd812ca82cbbf382618" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">FISCALIA GENERAL DE LA NACION</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 24,749</p>             <p style="margin: 3px 0;"><b>Sector:</b> NO APLICA</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> FISCALÃA GENERAL DE LA NACIÃN</p>             <p style="margin: 3px 0;"><b>Nivel:</b> NO APLICA</p>         </div>         </div>`)[0];
+                popup_66c7a6f93757d7f6fe3a31cf66119da8.setContent(html_2e0302e204521dd812ca82cbbf382618);
+            
+        
+
+        circle_marker_3536373d7c3318bdb516674946c0aef9.bindPopup(popup_66c7a6f93757d7f6fe3a31cf66119da8)
+        ;
+
+        
+    
+    
+            circle_marker_3536373d7c3318bdb516674946c0aef9.bindTooltip(
+                `<div>
+                     #33: FISCALIA GENERAL DE LA NACION
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_735f2df44e08e321b96eb2b8fd1c44c5 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_db8f48a027c94184a5424d75b2ee784d = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_2ea88948942ff9741dbd850445d83549 = $(`<div id="html_2ea88948942ff9741dbd850445d83549" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">UNIDAD ADMINISTRATIVA ESPECIAL DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 21,937</p>             <p style="margin: 3px 0;"><b>Sector:</b> HACIENDA Y CRÃDITO PÃBLICO</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> UNIDAD ADMINISTRATIVA ESPECIAL CON PERSONERÃA JURÃDICA</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_db8f48a027c94184a5424d75b2ee784d.setContent(html_2ea88948942ff9741dbd850445d83549);
+            
+        
+
+        circle_marker_735f2df44e08e321b96eb2b8fd1c44c5.bindPopup(popup_db8f48a027c94184a5424d75b2ee784d)
+        ;
+
+        
+    
+    
+            circle_marker_735f2df44e08e321b96eb2b8fd1c44c5.bindTooltip(
+                `<div>
+                     #230: UNIDAD ADMINISTRATIVA ESPECIAL DIRECCION DE IMPUESTOS Y ADUANAS NACIONALES
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3b5f146331199441f58ea2daede7107a = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_31f394b3731097e8737e854d947fcc17 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_db5b04d322cd92e3cb3861c3a966e2c6 = $(`<div id="html_db5b04d322cd92e3cb3861c3a966e2c6" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">INSTITUTO NACIONAL PENITENCIARIO Y CARCELARIO</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 18,595</p>             <p style="margin: 3px 0;"><b>Sector:</b> JUSTICIA Y DEL DERECHO</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> ESTABLECIMIENTO PÃBLICO</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_31f394b3731097e8737e854d947fcc17.setContent(html_db5b04d322cd92e3cb3861c3a966e2c6);
+            
+        
+
+        circle_marker_3b5f146331199441f58ea2daede7107a.bindPopup(popup_31f394b3731097e8737e854d947fcc17)
+        ;
+
+        
+    
+    
+            circle_marker_3b5f146331199441f58ea2daede7107a.bindTooltip(
+                `<div>
+                     #182: INSTITUTO NACIONAL PENITENCIARIO Y CARCELARIO
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_77e95604dc697d0d9937bd645c28feda = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_96a6356df62b2bd5b1f6fd1926c5d120 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_afb09ef668c33b3aa7d6d13d7e1fe14a = $(`<div id="html_afb09ef668c33b3aa7d6d13d7e1fe14a" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">SERVICIO NACIONAL DE APRENDIZAJE</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 11,857</p>             <p style="margin: 3px 0;"><b>Sector:</b> TRABAJO</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> ESTABLECIMIENTO PÃBLICO</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_96a6356df62b2bd5b1f6fd1926c5d120.setContent(html_afb09ef668c33b3aa7d6d13d7e1fe14a);
+            
+        
+
+        circle_marker_77e95604dc697d0d9937bd645c28feda.bindPopup(popup_96a6356df62b2bd5b1f6fd1926c5d120)
+        ;
+
+        
+    
+    
+            circle_marker_77e95604dc697d0d9937bd645c28feda.bindTooltip(
+                `<div>
+                     #189: SERVICIO NACIONAL DE APRENDIZAJE
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac1712029e683d4245f7341af1f080b3 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_29b3e33d34fd95a36603ccb274985f61 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_e50275a9419fb7dc0b19ba5e5f25b323 = $(`<div id="html_e50275a9419fb7dc0b19ba5e5f25b323" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">ECOPETROL S.A.</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 10,208</p>             <p style="margin: 3px 0;"><b>Sector:</b> MINAS Y ENERGIA</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> SOCIEDAD DE ECONOMÃA MIXTA</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_29b3e33d34fd95a36603ccb274985f61.setContent(html_e50275a9419fb7dc0b19ba5e5f25b323);
+            
+        
+
+        circle_marker_ac1712029e683d4245f7341af1f080b3.bindPopup(popup_29b3e33d34fd95a36603ccb274985f61)
+        ;
+
+        
+    
+    
+            circle_marker_ac1712029e683d4245f7341af1f080b3.bindTooltip(
+                `<div>
+                     #283: ECOPETROL S.A.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_61cd6a8370994ab3bcc81e8ccbe0cdf1 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_08d72fea13236bd38cf948581628733c = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_ee05a1bd41668441d09bec7d176f3049 = $(`<div id="html_ee05a1bd41668441d09bec7d176f3049" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 9,308</p>             <p style="margin: 3px 0;"><b>Sector:</b> IGUALDAD Y EQUIDAD</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> ESTABLECIMIENTO PÃBLICO</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_08d72fea13236bd38cf948581628733c.setContent(html_ee05a1bd41668441d09bec7d176f3049);
+            
+        
+
+        circle_marker_61cd6a8370994ab3bcc81e8ccbe0cdf1.bindPopup(popup_08d72fea13236bd38cf948581628733c)
+        ;
+
+        
+    
+    
+            circle_marker_61cd6a8370994ab3bcc81e8ccbe0cdf1.bindTooltip(
+                `<div>
+                     #260: INSTITUTO COLOMBIANO DE BIENESTAR FAMILIAR
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_386b5dbfe256ba22426b0a13f53ad647 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_6922634064b89b9b716b560cb30db601 = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_8d1a83646c43f6f1b587d1bb28c5683b = $(`<div id="html_8d1a83646c43f6f1b587d1bb28c5683b" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">BANCO AGRARIO DE COLOMBIA S.A.</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 7,924</p>             <p style="margin: 3px 0;"><b>Sector:</b> HACIENDA Y CRÃDITO PÃBLICO</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> SOCIEDAD DE ECONOMÃA MIXTA</p>             <p style="margin: 3px 0;"><b>Nivel:</b> DESCENTRALIZADO</p>         </div>         </div>`)[0];
+                popup_6922634064b89b9b716b560cb30db601.setContent(html_8d1a83646c43f6f1b587d1bb28c5683b);
+            
+        
+
+        circle_marker_386b5dbfe256ba22426b0a13f53ad647.bindPopup(popup_6922634064b89b9b716b560cb30db601)
+        ;
+
+        
+    
+    
+            circle_marker_386b5dbfe256ba22426b0a13f53ad647.bindTooltip(
+                `<div>
+                     #239: BANCO AGRARIO DE COLOMBIA S.A.
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c00107c6844563e346adfd50985ed8d5 = L.circleMarker(
+                [4.710989, -74.072092],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "lightblue", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_17be3625ff4a4fd3264522d290e073af);
+        
+    
+        var popup_5942816af89d6c403e42d7c4bbafd4dc = L.popup({
+  "maxWidth": 350,
+});
+
+        
+            
+                var html_1b55bec3946e399c9308afd1c7121534 = $(`<div id="html_1b55bec3946e399c9308afd1c7121534" style="width: 100.0%; height: 100.0%;">         <div style="font-family: Arial, sans-serif;">             <h4 style="color: #2E86AB; margin: 5px 0;">CONTRALORIA GENERAL DE LA REPUBLICA</h4>             <p style="margin: 3px 0;"><b>Empleos:</b> 6,829</p>             <p style="margin: 3px 0;"><b>Sector:</b> NO APLICA</p>             <p style="margin: 3px 0;"><b>Naturaleza:</b> CONTRALORÃA GENERAL DE LA REPÃBLICA</p>             <p style="margin: 3px 0;"><b>Nivel:</b> NO APLICA</p>         </div>         </div>`)[0];
+                popup_5942816af89d6c403e42d7c4bbafd4dc.setContent(html_1b55bec3946e399c9308afd1c7121534);
+            
+        
+
+        circle_marker_c00107c6844563e346adfd50985ed8d5.bindPopup(popup_5942816af89d6c403e42d7c4bbafd4dc)
+        ;
+
+        
+    
+    
+            circle_marker_c00107c6844563e346adfd50985ed8d5.bindTooltip(
+                `<div>
+                     #278: CONTRALORIA GENERAL DE LA REPUBLICA
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
